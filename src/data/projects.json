@@ -268,5 +268,44 @@
         "role": "Designer & Developer"
       }
     ]
+  },
+  {
+    "id": "07",
+    "slug": "showcase",
+    "title": "Showcase",
+    "category": "Full Stack / Mobile",
+    "year": "2026",
+    "description": "A Letterboxd-style social cinema platform — log and rate films, build ranked showcases, follow friends, and take on watch challenges — with a Next.js web app, a Laravel API, and a companion Expo/React Native mobile app.",
+    "tags": ["Next.js", "Laravel", "PostgreSQL", "React Native", "Expo", "TMDB API"],
+    "color": "#0A1613",
+    "accentColor": "#21998B",
+    "live": "https://showcase-cinema.netlify.app",
+    "coverImage": "/projects/showcase/home.png",
+    "images": [
+      "/projects/showcase/home.png",
+      "/projects/showcase/explore.png",
+      "/projects/showcase/community.png",
+      "/projects/showcase/challenges.png",
+      "/projects/showcase/showcases.png"
+    ],
+    "story": {
+      "headline": "Every film you watch, in one place worth returning to.",
+      "paragraphs": [
+        "Showcase is a bilingual (Arabic/English, RTL-first) social platform for people who take their film-watching seriously. Log a film with a star rating, a written review, or just a quote; build ranked showcases like \"five continents, five stories\"; follow mutuals and see their activity in a community feed; and long-press any film or showcase to send it straight to a friend, like forwarding a message.",
+        "A Challenges tab turns watching into a small game — daily, weekly, monthly, and yearly goals with live progress bars, backed by a Laravel API and a Postgres database (Neon) hosted on Render. Director and showcase pages show a running \"you've watched X of Y\" count, computed by cross-referencing TMDB filmography data against what you've actually logged.",
+        "The companion Expo/React Native app carries the same feed and features into a native swipe-based browsing experience — a full-screen deck of films with double-tap-to-mark-watched, a downloadable QR code that deep-links to your profile, and the same long-press suggestion flow, all talking to the same API as the web app."
+      ]
+    },
+    "whyBuilt": {
+      "headline": "To ship one product across three surfaces without three separate codebases' worth of drift.",
+      "paragraphs": [
+        "I wanted a project substantial enough to force real architectural decisions: a normalized Postgres schema shared by two very different clients, a REST API designed to serve both a browser and a native app equally well, and a design system (colors, type, iconography) kept in sync between a Tailwind-driven web app and a React Native app with zero shared UI code.",
+        "The mobile side pushed me through the full native-app lifecycle — diagnosing a real Reanimated/gesture-handler crash down to a documented upstream issue, fixing a broken native module registration, and setting up an EAS build pipeline (dev client for fast iteration, a distributable preview APK for testing on real devices).",
+        "Deploying it end to end — Laravel on Render, Postgres on Neon, the web app on Netlify, the mobile app via EAS — was as much the point as any single feature: proving I can take a product from local development to something a friend can actually open on their phone."
+      ]
+    },
+    "collaborators": [
+      { "name": "Adam Elmekadem", "role": "Full Stack Developer" }
+    ]
   }
 ]
