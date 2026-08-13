@@ -322,24 +322,21 @@ export default function ProjectDetail({ project }: { project: Project }) {
               <div style={{ display: "flex", gap: 24, marginBottom: "clamp(20px, 3vw, 32px)", flexWrap: "wrap" }}>
                 <span className="num-label" style={{ color: "var(--accent)" }}>{project.id}</span>
                 <span className="num-label">{project.year}</span>
-                {project.live && (
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="num-label"
-                    style={{
-                      color: project.accentColor,
-                      textDecoration: "none",
-                      borderBottom: `1px solid ${project.accentColor}`,
-                      transition: "opacity 0.2s",
-                    }}
-                    onMouseEnter={e => (e.currentTarget.style.opacity = "0.6")}
-                    onMouseLeave={e => (e.currentTarget.style.opacity = "1")}
-                  >
-                    Live ↗
-                  </a>
-                )}
+                <a
+                  href={project.live ?? "/maintenance"}
+                  {...(project.live ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="num-label"
+                  style={{
+                    color: project.accentColor,
+                    textDecoration: "none",
+                    borderBottom: `1px solid ${project.accentColor}`,
+                    transition: "opacity 0.2s",
+                  }}
+                  onMouseEnter={e => (e.currentTarget.style.opacity = "0.6")}
+                  onMouseLeave={e => (e.currentTarget.style.opacity = "1")}
+                >
+                  {project.live ? "Live ↗" : "Maintenance ↗"}
+                </a>
               </div>
 
               <div style={{ marginBottom: "clamp(24px, 4vw, 48px)" }}>
@@ -531,43 +528,40 @@ export default function ProjectDetail({ project }: { project: Project }) {
             </div>
 
             {/* ── LIVE PROJECT ─────────────────────────────────── */}
-            {project.live && (
-              <div style={{ borderBottom: "1px solid var(--line)" }}>
-                {/* outer div is visible → whileInView fires; inner div clips the slide */}
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, amount: 0.3 }}
+            <div style={{ borderBottom: "1px solid var(--line)" }}>
+              {/* outer div is visible → whileInView fires; inner div clips the slide */}
+              <motion.div
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+              >
+                <a
+                  href={project.live ?? "/maintenance"}
+                  {...(project.live ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  style={{ display: "block", textDecoration: "none" }}
                 >
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ display: "block", textDecoration: "none" }}
-                  >
-                    <div className="container-full" style={{ paddingTop: "clamp(40px, 6vw, 80px)", paddingBottom: "clamp(40px, 6vw, 80px)", overflow: "hidden" }}>
-                      <motion.div
-                        variants={{
-                          hidden:  { y: "110%" },
-                          visible: { y: 0, transition: { duration: 0.9, ease: [0.16, 1, 0.3, 1] } },
+                  <div className="container-full" style={{ paddingTop: "clamp(40px, 6vw, 80px)", paddingBottom: "clamp(40px, 6vw, 80px)", overflow: "hidden" }}>
+                    <motion.div
+                      variants={{
+                        hidden:  { y: "110%" },
+                        visible: { y: 0, transition: { duration: 0.9, ease: [0.16, 1, 0.3, 1] } },
+                      }}
+                    >
+                      <TextGlitch
+                        text={project.live ? "VISIT PROJECT ↗" : "UNDER MAINTENANCE ↗"}
+                        className="font-display"
+                        style={{
+                          fontSize: "clamp(52px, 10vw, 130px)",
+                          lineHeight: 0.88,
+                          letterSpacing: "-0.02em",
+                          color: "var(--paper)",
                         }}
-                      >
-                        <TextGlitch
-                          text="VISIT PROJECT ↗"
-                          className="font-display"
-                          style={{
-                            fontSize: "clamp(52px, 10vw, 130px)",
-                            lineHeight: 0.88,
-                            letterSpacing: "-0.02em",
-                            color: "var(--paper)",
-                          }}
-                        />
-                      </motion.div>
-                    </div>
-                  </a>
-                </motion.div>
-              </div>
-            )}
+                      />
+                    </motion.div>
+                  </div>
+                </a>
+              </motion.div>
+            </div>
 
             {/* ── Footer ──────────────────────────────────────── */}
             <div
