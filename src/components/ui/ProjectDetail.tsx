@@ -263,7 +263,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
   const toolsRef  = useRef<HTMLDivElement>(null);
   const sigRef    = useRef<HTMLDivElement>(null);
 
-  const useReveal = (target: React.RefObject<HTMLDivElement | null>) => {
+  const useReveal = (target?: React.RefObject<HTMLDivElement | null>) => {
     const { scrollYProgress: sp } = useScroll({ target, offset: ["start end", "center center"] });
     return {
       opacity: useTransform(sp, [0, 0.5], [0, 1]),
@@ -272,7 +272,13 @@ export default function ProjectDetail({ project }: { project: Project }) {
   };
 
   const story = useReveal(storyRef);
-  const why   = useReveal(whyRef);
+  const why   = useReveal(project.whyBuilt ? whyRef : undefined);
+
+  /* Section numbers follow the sections a project actually has */
+  const sectionNo = (() => {
+    const order = ["gallery", "story", ...(project.whyBuilt ? ["why"] : []), "tools", "sig"];
+    return (key: string) => String(order.indexOf(key) + 1).padStart(2, "0");
+  })();
   const tools = useReveal(toolsRef);
   const sig   = useReveal(sigRef);
 
@@ -337,6 +343,19 @@ export default function ProjectDetail({ project }: { project: Project }) {
                 >
                   {project.live ? "Live ↗" : "Maintenance ↗"}
                 </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="num-label"
+                    style={{ color: "var(--dim)", textDecoration: "none", borderBottom: "1px solid var(--line)", transition: "color 0.2s" }}
+                    onMouseEnter={e => (e.currentTarget.style.color = "var(--paper)")}
+                    onMouseLeave={e => (e.currentTarget.style.color = "var(--dim)")}
+                  >
+                    Code ↗
+                  </a>
+                )}
               </div>
 
               <div style={{ marginBottom: "clamp(24px, 4vw, 48px)" }}>
@@ -355,7 +374,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
             {/* ── 01 GALLERY ──────────────────────────────────── */}
             <div style={detailSectionStyle}>
               <div className="container-full flex items-center justify-between" style={{ height: "clamp(56px, 7vw, 72px)", borderBottom: "1px solid var(--line)" }}>
-                <span className="num-label" style={{ color: "var(--accent)" }}>01 — GALLERY</span>
+                <span className="num-label" style={{ color: "var(--accent)" }}>{sectionNo("gallery")} — GALLERY</span>
                 <span className="num-label">{project.images.length} SCREENSHOTS</span>
               </div>
 
@@ -365,7 +384,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
             {/* ── 02 THE STORY ────────────────────────────────── */}
             <div style={detailSectionStyle}>
               <div className="container-full flex items-center justify-between" style={{ height: "clamp(56px, 7vw, 72px)", borderBottom: "1px solid var(--line)" }}>
-                <span className="num-label" style={{ color: "var(--accent)" }}>02 — THE STORY</span>
+                <span className="num-label" style={{ color: "var(--accent)" }}>{sectionNo("story")} — THE STORY</span>
                 <span className="num-label">PROJECT NARRATIVE</span>
               </div>
 
@@ -403,10 +422,11 @@ export default function ProjectDetail({ project }: { project: Project }) {
               </div>
             </div>
 
-            {/* ── 03 WHY I BUILT IT ───────────────────────────── */}
+            {/* ── WHY I BUILT IT (only when written) ─────────── */}
+            {project.whyBuilt && (
             <div style={detailSectionStyle}>
               <div className="container-full flex items-center justify-between" style={{ height: "clamp(56px, 7vw, 72px)", borderBottom: "1px solid var(--line)" }}>
-                <span className="num-label" style={{ color: "var(--accent)" }}>03 — WHY I BUILT IT</span>
+                <span className="num-label" style={{ color: "var(--accent)" }}>{sectionNo("why")} — WHY I BUILT IT</span>
                 <span className="num-label">CONCEPT &amp; INTENT</span>
               </div>
 
@@ -434,7 +454,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
                       key={i}
                       style={{
                         ...detailCopyStyle,
-                        marginBottom: i < project.whyBuilt.paragraphs.length - 1 ? 20 : 0,
+                        marginBottom: i < (project.whyBuilt?.paragraphs.length ?? 0) - 1 ? 20 : 0,
                       }}
                     >
                       {p}
@@ -443,11 +463,12 @@ export default function ProjectDetail({ project }: { project: Project }) {
                 </motion.div>
               </div>
             </div>
+            )}
 
             {/* ── 04 TOOLS & COLLABORATORS ────────────────────── */}
             <div style={detailSectionStyle}>
               <div className="container-full flex items-center justify-between" style={{ height: "clamp(56px, 7vw, 72px)", borderBottom: "1px solid var(--line)" }}>
-                <span className="num-label" style={{ color: "var(--accent)" }}>04 — TOOLS &amp; COLLABORATORS</span>
+                <span className="num-label" style={{ color: "var(--accent)" }}>{sectionNo("tools")} — TOOLS &amp; COLLABORATORS</span>
                 <span className="num-label">STACK / TEAM</span>
               </div>
 
@@ -499,7 +520,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
             {/* ── 05 SIGNATURE ────────────────────────────────── */}
             <div style={detailSectionStyle}>
               <div className="container-full flex items-center justify-between" style={{ height: "clamp(56px, 7vw, 72px)", borderBottom: "1px solid var(--line)" }}>
-                <span className="num-label" style={{ color: "var(--accent)" }}>05 — LEAVE YOUR MARK</span>
+                <span className="num-label" style={{ color: "var(--accent)" }}>{sectionNo("sig")} — LEAVE YOUR MARK</span>
                 <span className="num-label">SIGNATURE</span>
               </div>
 

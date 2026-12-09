@@ -5,7 +5,7 @@ import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { motion, AnimatePresence, useMotionValue, useSpring } from "framer-motion";
-import { projects } from "@/lib/projects-data";
+import { projects, projectYears } from "@/lib/projects-data";
 import { useNavigate } from "@/components/providers/TransitionProvider";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -56,7 +56,7 @@ export default function Work() {
         style={{ height: "clamp(56px, 7vw, 72px)", borderBottom: "1px solid var(--line)" }}
       >
         <span className="num-label">SELECTED WORK</span>
-        <span className="num-label">2022 — 2024</span>
+        <span className="num-label">{projectYears.from} — {projectYears.to}</span>
       </div>
 
       {/* ── Section title ──────────────────────────────────── */}
