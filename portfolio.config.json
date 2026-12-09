@@ -1,0 +1,28 @@
+{
+  "$comment": "Settings for scripts/sync-projects.mjs. A public, non-fork GitHub repo of `owner` appears on the portfolio when it has a live site (found on Netlify, in the repo's Website field, in `sites` below, or as a *.netlify.app link in its README), or when it has the `portfolio` topic. Add the `no-portfolio` topic to a repo, or its name to `exclude`, to keep it off.",
+  "owner": "Adam-Elmekadem",
+  "includeTopic": "portfolio",
+  "excludeTopics": ["no-portfolio", "portfolio-hide"],
+  "exclude": [
+    "AE-Portfolio",
+    "AE_Portfolio",
+    "My-Portolio-Web-Site",
+    "Adam-Elmekadem",
+    "showcase_mobile",
+    "showcase_backend",
+    "birthday-gift",
+    "jamila-birthday-gift"
+  ],
+  "sites": {
+    "kout-rebelle": "https://kout-rebelle.netlify.app",
+    "kout-mercereze": "https://kout-mercereze.netlify.app",
+    "kout-couture-cola": "https://kout-couture-cola.netlify.app",
+    "easymouse-website": "https://easymouse.netlify.app",
+    "ShowCase": "https://showcase-cinema.netlify.app",
+    "VISION": "https://visio-n.netlify.app",
+    "A-K-Store": "https://akstor-e.netlify.app"
+  },
+  "screenshots": {
+    "desktop": { "width": 1440, "height": 900, "count": 4 }
+  }
+}

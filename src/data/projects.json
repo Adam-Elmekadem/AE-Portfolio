@@ -1,5 +1,56 @@
 [
   {
+    "id": "00",
+    "slug": "easymouse",
+    "title": "EasyMouse",
+    "category": "Mobile / Desktop / Web",
+    "year": "2026",
+    "description": "Turns a phone into a wireless touchpad, presentation remote and mini keyboard for a Windows PC. Scan one QR code and control the computer from anywhere in the room.",
+    "tags": [
+      "React Native",
+      "Expo",
+      "Next.js",
+      "Tailwind CSS",
+      "Motion",
+      "GSAP",
+      "Supabase",
+      "Netlify"
+    ],
+    "color": "#0A0E2A",
+    "accentColor": "#8B7CFF",
+    "live": "https://easymouse.netlify.app",
+    "repo": "Adam-Elmekadem/easymouse-website",
+    "coverImage": "/projects/easymouse/hero.jpg",
+    "images": [
+      "/projects/easymouse/hero.jpg",
+      "/projects/easymouse/features.jpg",
+      "/projects/easymouse/quick-connect.jpg",
+      "/projects/easymouse/downloads.jpg",
+      "/projects/easymouse/changelog.jpg"
+    ],
+    "story": {
+      "headline": "Your phone, now a wireless mouse.",
+      "paragraphs": [
+        "EasyMouse is three pieces that work as one: an Android app, a small Windows companion that lives in the tray, and a download site. The phone becomes a laptop-style touchpad (one finger to point, tap to click, two fingers to scroll or right-click), a presentation remote with big Next and Previous buttons, and a mini keyboard for text and shortcuts like Alt+Tab or Esc.",
+        "Pairing takes one scan: the PC shows a QR code (or a 6-digit code), the phone reads it, and the user approves the phone on the PC. Everything stays on the local Wi-Fi network and the link is encrypted with a certificate, so no account and no cloud server sit between the phone and the computer.",
+        "The website is built with Next.js, Tailwind CSS 4, Motion and GSAP in a dark blue and purple look. It reads its download links from Supabase, serves the 1.0.0 builds from GitHub Releases, keeps a changelog of every version, and lets people rate the app."
+      ]
+    },
+    "whyBuilt": {
+      "headline": "Presenters shouldn't need to carry a clicker.",
+      "paragraphs": [
+        "Presenting usually means either carrying a clicker or walking back to the laptop to change a slide or scroll a page. Almost everyone already has a phone in their pocket, so the phone should be the remote.",
+        "The project pushed me past the browser: touch gestures that feel as smooth as a real trackpad, low-latency messages over the local network, a native Windows service that moves the cursor, and a release pipeline that ships an APK and an installer from one version number."
+      ]
+    },
+    "collaborators": [
+      {
+        "name": "Adam Elmekadem",
+        "role": "Design & Development"
+      }
+    ]
+  },
+  {
     "id": "01",
     "slug": "a-k-store",
     "title": "A&K Store",
@@ -16,6 +67,7 @@
     "color": "#0D1F0D",
     "accentColor": "#C8FF2E",
     "live": "https://akstor-e.netlify.app/",
+    "repo": "Adam-Elmekadem/A-K-Store",
     "coverImage": "/projects/a_k_store/new_collection.png",
     "images": [
       "/projects/a_k_store/Capture d'écran 2026-05-28 205557.png",
@@ -111,6 +163,7 @@
     ],
     "color": "#1F0D1F",
     "accentColor": "#FF8BE8",
+    "repo": "Adam-Elmekadem/E-Grden-Landing-Page",
     "coverImage": "https://picsum.photos/seed/egarden-cover/1200/800",
     "images": [
       "https://picsum.photos/seed/egarden-1/1200/800",
@@ -196,6 +249,7 @@
     ],
     "color": "#0D1F1F",
     "accentColor": "#8BFFF0",
+    "repo": "Adam-Elmekadem/AE-Portfolio",
     "coverImage": "https://picsum.photos/seed/port-cover/1200/800",
     "images": [
       "https://picsum.photos/seed/port-1/1200/800",
@@ -240,6 +294,7 @@
     "color": "#1A0A00",
     "accentColor": "#FF4D00",
     "live": "https://visio-n.netlify.app",
+    "repo": "Adam-Elmekadem/VISION",
     "coverImage": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1200&q=85",
     "images": [
       "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1200&q=85",
@@ -276,10 +331,18 @@
     "category": "Full Stack / Mobile",
     "year": "2026",
     "description": "A Letterboxd-style social cinema platform — log and rate films, build ranked showcases, follow friends, and take on watch challenges — with a Next.js web app, a Laravel API, and a companion Expo/React Native mobile app.",
-    "tags": ["Next.js", "Laravel", "PostgreSQL", "React Native", "Expo", "TMDB API"],
+    "tags": [
+      "Next.js",
+      "Laravel",
+      "PostgreSQL",
+      "React Native",
+      "Expo",
+      "TMDB API"
+    ],
     "color": "#0A1613",
     "accentColor": "#21998B",
     "live": "https://showcase-cinema.netlify.app",
+    "repo": "Adam-Elmekadem/ShowCase",
     "coverImage": "/projects/showcase/home.png",
     "images": [
       "/projects/showcase/home.png",
@@ -305,7 +368,10 @@
       ]
     },
     "collaborators": [
-      { "name": "Adam Elmekadem", "role": "Full Stack Developer" }
+      {
+        "name": "Adam Elmekadem",
+        "role": "Full Stack Developer"
+      }
     ]
   }
 ]
