@@ -42,7 +42,8 @@ jobs:
         run: node scripts/sync-projects.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          # Either secret name works; PORTFOLIO_AUOMATED_CHAIN_PAT is the one set up first.
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN || secrets.PORTFOLIO_AUOMATED_CHAIN_PAT }}
 
       - name: Install a browser for screenshots
         if: steps.sync.outputs.shots == 'true'

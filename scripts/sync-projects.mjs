@@ -69,7 +69,11 @@ async function netlifySites() {
     const res = await fetch(`https://api.netlify.com/api/v1/sites?filter=all&per_page=100&page=${page}`, {
       headers: { Authorization: `Bearer ${token}`, "User-Agent": "portfolio-sync" },
     });
-    if (!res.ok) throw new Error(`Netlify ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    if (!res.ok) {
+      // A wrong or expired token must not stop the sync: fall back to the other sources.
+      console.warn(`! Netlify API answered ${res.status}; is the secret a Netlify personal access token? Continuing without it.`);
+      return map;
+    }
     const sites = await res.json();
     for (const s of sites) {
       const repoUrl = s.build_settings?.repo_url ?? "";
