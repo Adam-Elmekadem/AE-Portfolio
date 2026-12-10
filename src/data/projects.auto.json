@@ -10,6 +10,8 @@
       "Next.js",
       "React",
       "Tailwind CSS",
+      "GSAP",
+      "Motion",
       "TypeScript",
       "JavaScript",
       "Netlify"
@@ -20,7 +22,7 @@
     "github": "https://github.com/Adam-Elmekadem/kout-rebelle",
     "repo": "Adam-Elmekadem/kout-rebelle",
     "source": "auto",
-    "pushedAt": "2026-11-06T23:53:31Z",
+    "pushedAt": "2026-12-09T12:09:11Z",
     "coverImage": "/projects/auto/kout-rebelle/cover.jpg",
     "images": [
       "/projects/auto/kout-rebelle/cover.jpg",
@@ -31,51 +33,8 @@
     "story": {
       "headline": "Rebelle — cold-weather streetwear concept by Kout Project",
       "paragraphs": [
-        "An original cold-weather streetwear brand chapter for Kout Project. The site includes a cinematic campaign landing page, an eight-piece collection with category and price filters, dedicated product pages, a persistent bag, a guided concept checkout, and About and Contact pages."
-      ]
-    },
-    "whyBuilt": null,
-    "collaborators": [
-      {
-        "name": "Adam Elmekadem",
-        "role": "Design & Development"
-      }
-    ]
-  },
-  {
-    "id": "",
-    "slug": "kout-mercereze",
-    "title": "Kout Mercereze",
-    "category": "Front End / Next.js",
-    "year": "2026",
-    "description": "Mercereze luxury fashion concept by Kout Project",
-    "tags": [
-      "Next.js",
-      "React",
-      "Tailwind CSS",
-      "TypeScript",
-      "JavaScript",
-      "Netlify"
-    ],
-    "color": "#0B0F24",
-    "accentColor": "#7C8CFF",
-    "live": "https://kout-mercereze.netlify.app",
-    "github": "https://github.com/Adam-Elmekadem/kout-mercereze",
-    "repo": "Adam-Elmekadem/kout-mercereze",
-    "source": "auto",
-    "pushedAt": "2026-11-06T19:49:36Z",
-    "coverImage": "/projects/auto/kout-mercereze/cover.jpg",
-    "images": [
-      "/projects/auto/kout-mercereze/cover.jpg",
-      "/projects/auto/kout-mercereze/screen-1.jpg",
-      "/projects/auto/kout-mercereze/screen-2.jpg",
-      "/projects/auto/kout-mercereze/screen-3.jpg"
-    ],
-    "story": {
-      "headline": "Mercereze luxury fashion concept by Kout Project",
-      "paragraphs": [
-        "An independent luxury fashion concept and interactive portfolio storefront for Kout Project.",
-        "Replace concept renders and indicative prices with photographed products and real inventory. Connect a commerce backend, fulfillment and policies before offering transactions. Set the final site domain in the metadata configuration before deployment, then add a social preview image. Obtain trademark clearance for the brand name and mark in each intended market."
+        "An original cold-weather streetwear brand chapter for Kout Project: what if Rebelle were a fashion house? Independent concept, not affiliated with any beverage or energy brand.",
+        "Version 2 is a full fashion-house site built with Next.js 16, Tailwind CSS 4, Motion, GSAP ScrollTrigger and Lenis: a cinematic home, a 12-piece shop (two capsules, Shift / 01 and Whiteout) with filters, product pages with size guide and \"worn with\" pairings, collection pages, a five-look lookbook rail, a campaign film, a brand house page, a journal, a wishlist, a care guide and a three-step demo checkout. Old routes /about, /contact, /cart and /checkout/ redirect to their new homes."
       ]
     },
     "whyBuilt": null,
@@ -97,6 +56,8 @@
       "Next.js",
       "React",
       "Tailwind CSS",
+      "GSAP",
+      "Motion",
       "TypeScript",
       "JavaScript",
       "Netlify"
@@ -107,7 +68,7 @@
     "github": "https://github.com/Adam-Elmekadem/kout-couture-cola",
     "repo": "Adam-Elmekadem/kout-couture-cola",
     "source": "auto",
-    "pushedAt": "2026-11-06T18:23:23Z",
+    "pushedAt": "2026-12-09T11:58:15Z",
     "coverImage": "/projects/auto/kout-couture-cola/cover.jpg",
     "images": [
       "/projects/auto/kout-couture-cola/cover.jpg",
@@ -119,7 +80,55 @@
       "headline": "Couture-Cola streetwear concept by Kout Project",
       "paragraphs": [
         "An independent streetwear concept in the Kout Project portfolio. Familiar pop energy is rebuilt as collectible outerwear, fleece, and utility cuts. The page is a working design demo with product filtering, product detail dialogs, size selection, and a local concept bag. It does not take orders or payments.",
-        "This is independent speculative work, not an official collaboration with any beverage brand. The identity deliberately avoids existing script marks and trade dress. Seek trademark review before commercial use."
+        "This is independent speculative work, not an official collaboration with any beverage brand. The identity deliberately avoids existing script marks and trade dress. Seek trademark review before commercial use.",
+        "Next.js 16 App Router, Tailwind CSS 4, Motion, GSAP ScrollTrigger and Lenis."
+      ]
+    },
+    "whyBuilt": null,
+    "collaborators": [
+      {
+        "name": "Adam Elmekadem",
+        "role": "Design & Development"
+      }
+    ]
+  },
+  {
+    "id": "",
+    "slug": "kout-mercereze",
+    "title": "Kout Mercereze",
+    "category": "Front End / Next.js",
+    "year": "2026",
+    "description": "Mercereze luxury fashion concept by Kout Project",
+    "tags": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "GSAP",
+      "Motion",
+      "TypeScript",
+      "JavaScript",
+      "Netlify"
+    ],
+    "color": "#0B0F24",
+    "accentColor": "#7C8CFF",
+    "live": "https://kout-mercereze.netlify.app",
+    "github": "https://github.com/Adam-Elmekadem/kout-mercereze",
+    "repo": "Adam-Elmekadem/kout-mercereze",
+    "source": "auto",
+    "pushedAt": "2026-12-09T11:46:38Z",
+    "coverImage": "/projects/auto/kout-mercereze/cover.jpg",
+    "images": [
+      "/projects/auto/kout-mercereze/cover.jpg",
+      "/projects/auto/kout-mercereze/screen-1.jpg",
+      "/projects/auto/kout-mercereze/screen-2.jpg",
+      "/projects/auto/kout-mercereze/screen-3.jpg"
+    ],
+    "story": {
+      "headline": "Mercereze luxury fashion concept by Kout Project",
+      "paragraphs": [
+        "An independent luxury fashion concept and interactive portfolio storefront for Kout Project.",
+        "Next.js 16 App Router, Tailwind CSS 4, Motion, GSAP ScrollTrigger and Lenis smooth scrolling.",
+        "Replace concept renders and indicative prices with photographed products and real inventory. Connect a commerce backend, fulfillment and policies before offering transactions. Set the final site domain in the metadata configuration before deployment, then add a social preview image. Obtain trademark clearance for the brand name and mark in each intended market."
       ]
     },
     "whyBuilt": null,
