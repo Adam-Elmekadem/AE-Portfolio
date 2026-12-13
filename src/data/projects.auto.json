@@ -1,6 +1,44 @@
 [
   {
     "id": "",
+    "slug": "pixel-quest-portfolio",
+    "title": "Pixel Quest Portfolio",
+    "category": "Front End / TypeScript",
+    "year": "2026",
+    "description": "a game prfolio",
+    "tags": [
+      "TypeScript",
+      "Netlify"
+    ],
+    "color": "#1F170B",
+    "accentColor": "#FFC14D",
+    "live": "https://adam-elmekadem-pixel-quest.netlify.app",
+    "github": "https://github.com/Adam-Elmekadem/pixel-quest-portfolio",
+    "repo": "Adam-Elmekadem/pixel-quest-portfolio",
+    "source": "auto",
+    "pushedAt": "2026-12-13T23:39:32Z",
+    "coverImage": "/projects/auto/pixel-quest-portfolio/cover.jpg",
+    "images": [
+      "/projects/auto/pixel-quest-portfolio/cover.jpg"
+    ],
+    "story": {
+      "headline": "a game prfolio",
+      "paragraphs": [
+        "A playable 2D pixel-art portfolio for Adam Elmekadem, full-stack developer and graphic designer. Walk through each level to discover the About, Experience and Skills chapters. Recruiters can skip the game: the CV and Contact buttons are always visible in the top right corner.",
+        "All portfolio text lives in JSON, so it can change without touching game code:",
+        "Phase 0 (this): repo, Phaser 4, JSON content, CV download, CI, deploy. Next: title screen with a \"View portfolio\" fast path, a hub, and hand-built Tiled levels."
+      ]
+    },
+    "whyBuilt": null,
+    "collaborators": [
+      {
+        "name": "Adam Elmekadem",
+        "role": "Design & Development"
+      }
+    ]
+  },
+  {
+    "id": "",
     "slug": "kout-rebelle",
     "title": "Kout Rebelle",
     "category": "Front End / Next.js",
