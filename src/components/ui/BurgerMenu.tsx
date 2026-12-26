@@ -13,10 +13,11 @@ const NAV_LINKS = [
   { label: "Profile",    num: "02", href: "#about"       },
   { label: "Skills",     num: "03", href: "#competences" },
   { label: "Experience", num: "04", href: "#experience"  },
-  { label: "Guestbook",  num: "05", href: "#guestbook"   },
-  { label: "Contact",    num: "06", href: "#contact"     },
-  { label: "Gallery",    num: "07", href: "/gallery"     },
-  { label: "Socials",    num: "08", href: "/socials"     },
+  { label: "Pricing",    num: "05", href: "#pricing"     },
+  { label: "Guestbook",  num: "06", href: "#guestbook"   },
+  { label: "Contact",    num: "07", href: "#contact"     },
+  { label: "Gallery",    num: "08", href: "/gallery"     },
+  { label: "Socials",    num: "09", href: "/socials"     },
 ];
 
 export default function BurgerMenu() {

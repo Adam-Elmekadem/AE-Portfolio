@@ -8,6 +8,7 @@ import About from "@/components/sections/About";
 import Competences from "@/components/sections/Competences";
 import SoftSkills from "@/components/sections/SoftSkills";
 import Experience from "@/components/sections/Experience";
+import Pricing from "@/components/sections/Pricing";
 import Contact from "@/components/sections/Contact";
 import Guestbook from "@/components/sections/Guestbook";
 import Loader from "@/components/ui/Loader";
@@ -30,6 +31,7 @@ export default function HomeClient() {
           <Competences />
           <SoftSkills />
           <Experience />
+          <Pricing />
           <Guestbook />
           <Contact />
         </main>

@@ -17,6 +17,7 @@ const IMAGES = [
   "/images.png",
   "/img1.png",
   "/img2.png",
+  "/images.png",
 ];
 
 const SLIDES = IMAGES.map(img => ({ img }));
@@ -26,7 +27,8 @@ const NAV_ITEMS = [
   { label: "PROFILE",     num: "02", section: "#about",       slide: 2 },
   { label: "SKILLS",      num: "03", section: "#competences", slide: 3 },
   { label: "EXPERIENCE",  num: "04", section: "#experience",  slide: 4 },
-  { label: "CONTACT",     num: "05", section: "#contact",     slide: 5 },
+  { label: "PRICING",     num: "05", section: "#pricing",     slide: 5 },
+  { label: "CONTACT",     num: "06", section: "#contact",     slide: 6 },
 ];
 
 const services = [
